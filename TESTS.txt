@@ -1,0 +1,54 @@
+test_all_18_upstream_manifests_pass (test_trustanchorproof.TrustAnchorProofTests.test_all_18_upstream_manifests_pass) ... ok
+test_anchor_fingerprint_substitution_rejected (test_trustanchorproof.TrustAnchorProofTests.test_anchor_fingerprint_substitution_rejected) ... ok
+test_audit_redaction_and_tamper_detection (test_trustanchorproof.TrustAnchorProofTests.test_audit_redaction_and_tamper_detection) ... ok
+test_chain_break_missing_parent_rejected (test_trustanchorproof.TrustAnchorProofTests.test_chain_break_missing_parent_rejected) ... ok
+test_chain_role_inversion_rejected (test_trustanchorproof.TrustAnchorProofTests.test_chain_role_inversion_rejected) ... ok
+test_cli_live_verdict_block (test_trustanchorproof.TrustAnchorProofTests.test_cli_live_verdict_block) ... ok
+test_consistency_gap_rejected (test_trustanchorproof.TrustAnchorProofTests.test_consistency_gap_rejected) ... ok
+test_consistency_parent_fork_rejected (test_trustanchorproof.TrustAnchorProofTests.test_consistency_parent_fork_rejected) ... ok
+test_consistency_valid_chain (test_trustanchorproof.TrustAnchorProofTests.test_consistency_valid_chain) ... ok
+test_continuity_digest_substitution_rejected (test_trustanchorproof.TrustAnchorProofTests.test_continuity_digest_substitution_rejected) ... ok
+test_continuity_exact_four_upstream_digests (test_trustanchorproof.TrustAnchorProofTests.test_continuity_exact_four_upstream_digests) ... ok
+test_crl_good_evidence_passes (test_trustanchorproof.TrustAnchorProofTests.test_crl_good_evidence_passes) ... ok
+test_duplicate_anchor_id_rejected (test_trustanchorproof.TrustAnchorProofTests.test_duplicate_anchor_id_rejected) ... ok
+test_expired_anchor_rejected (test_trustanchorproof.TrustAnchorProofTests.test_expired_anchor_rejected) ... ok
+test_expired_revocation_evidence_rejected (test_trustanchorproof.TrustAnchorProofTests.test_expired_revocation_evidence_rejected) ... ok
+test_expired_timestamp_token_rejected (test_trustanchorproof.TrustAnchorProofTests.test_expired_timestamp_token_rejected) ... ok
+test_fuzzed_anchor_fingerprints_rejected (test_trustanchorproof.TrustAnchorProofTests.test_fuzzed_anchor_fingerprints_rejected) ... ok
+test_fuzzed_timestamps_fail_closed (test_trustanchorproof.TrustAnchorProofTests.test_fuzzed_timestamps_fail_closed) ... ok
+test_intermediate_signature_forgery_rejected (test_trustanchorproof.TrustAnchorProofTests.test_intermediate_signature_forgery_rejected) ... ok
+test_issuer_signature_forgery_rejected (test_trustanchorproof.TrustAnchorProofTests.test_issuer_signature_forgery_rejected) ... ok
+test_live_registry_not_configured (test_trustanchorproof.TrustAnchorProofTests.test_live_registry_not_configured) ... ok
+test_live_verdict_blocks_without_production_anchors (test_trustanchorproof.TrustAnchorProofTests.test_live_verdict_blocks_without_production_anchors) ... ok
+test_missing_continuity_digest_rejected (test_trustanchorproof.TrustAnchorProofTests.test_missing_continuity_digest_rejected) ... ok
+test_not_yet_valid_anchor_rejected (test_trustanchorproof.TrustAnchorProofTests.test_not_yet_valid_anchor_rejected) ... ok
+test_ocsp_good_evidence_passes (test_trustanchorproof.TrustAnchorProofTests.test_ocsp_good_evidence_passes) ... ok
+test_pin_change_against_expected_rejected (test_trustanchorproof.TrustAnchorProofTests.test_pin_change_against_expected_rejected) ... ok
+test_production_assurance_not_faked (test_trustanchorproof.TrustAnchorProofTests.test_production_assurance_not_faked) ... ok
+test_registry_empty_fails_closed (test_trustanchorproof.TrustAnchorProofTests.test_registry_empty_fails_closed) ... ok
+test_registry_valid_three_level_hierarchy (test_trustanchorproof.TrustAnchorProofTests.test_registry_valid_three_level_hierarchy) ... ok
+test_replayed_revocation_evidence_rejected (test_trustanchorproof.TrustAnchorProofTests.test_replayed_revocation_evidence_rejected) ... ok
+test_replayed_timestamp_token_rejected (test_trustanchorproof.TrustAnchorProofTests.test_replayed_timestamp_token_rejected) ... ok
+test_revocation_target_substitution_rejected (test_trustanchorproof.TrustAnchorProofTests.test_revocation_target_substitution_rejected) ... ok
+test_revoked_anchor_rejected (test_trustanchorproof.TrustAnchorProofTests.test_revoked_anchor_rejected) ... ok
+test_revoked_crl_fails_closed (test_trustanchorproof.TrustAnchorProofTests.test_revoked_crl_fails_closed) ... ok
+test_root_signature_forgery_rejected (test_trustanchorproof.TrustAnchorProofTests.test_root_signature_forgery_rejected) ... ok
+test_rotation_requires_old_anchor_pin (test_trustanchorproof.TrustAnchorProofTests.test_rotation_requires_old_anchor_pin) ... ok
+test_rotation_substitution_rejected (test_trustanchorproof.TrustAnchorProofTests.test_rotation_substitution_rejected) ... ok
+test_rotation_tamper_rejected (test_trustanchorproof.TrustAnchorProofTests.test_rotation_tamper_rejected) ... ok
+test_rotation_valid_lineage (test_trustanchorproof.TrustAnchorProofTests.test_rotation_valid_lineage) ... ok
+test_split_view_same_sequence_rejected (test_trustanchorproof.TrustAnchorProofTests.test_split_view_same_sequence_rejected) ... ok
+test_stale_timestamp_token_rejected (test_trustanchorproof.TrustAnchorProofTests.test_stale_timestamp_token_rejected) ... ok
+test_suspended_anchor_rejected (test_trustanchorproof.TrustAnchorProofTests.test_suspended_anchor_rejected) ... ok
+test_suspended_ocsp_fails_closed (test_trustanchorproof.TrustAnchorProofTests.test_suspended_ocsp_fails_closed) ... ok
+test_timestamp_clock_skew_rejected (test_trustanchorproof.TrustAnchorProofTests.test_timestamp_clock_skew_rejected) ... ok
+test_timestamp_evidence_digest_substitution_rejected (test_trustanchorproof.TrustAnchorProofTests.test_timestamp_evidence_digest_substitution_rejected) ... ok
+test_timestamp_signature_tamper_rejected (test_trustanchorproof.TrustAnchorProofTests.test_timestamp_signature_tamper_rejected) ... ok
+test_timestamp_token_valid (test_trustanchorproof.TrustAnchorProofTests.test_timestamp_token_valid) ... ok
+test_timestamp_tsa_fingerprint_substitution_rejected (test_trustanchorproof.TrustAnchorProofTests.test_timestamp_tsa_fingerprint_substitution_rejected) ... ok
+test_unpinned_root_rejected (test_trustanchorproof.TrustAnchorProofTests.test_unpinned_root_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 0.396s
+
+OK

@@ -1,0 +1,19 @@
+{
+  "assurance": "SYNTHETIC_TEST_ONLY",
+  "evidence_sha256": "50e5d3bc7db821b3b288feeaf30654cd4b346d3a56e81e5087a1e4291894700e",
+  "expires_at": "2026-12-16T12:04:00Z",
+  "issued_at": "2026-12-16T11:59:00Z",
+  "nonce_sha256": "4de895e71dc45a3855edd4bdc9816a547fcf6d6af4f20a7caec04e916712e8e6",
+  "observed_at": "2026-12-16T12:00:00Z",
+  "schema": "TrustedTimestampToken/1",
+  "signature": {
+    "algorithm": "HMAC-SHA256-TEST-ONLY",
+    "key_id": "test-key-1",
+    "signer_fingerprint": "a2e24abf8a65feae08ad2775bab10b625195b0774f15e84d9d244bf4a57b078f",
+    "signer_id": "tsa-1",
+    "value": "61bdae5275228ad032e79eeecaf2ecb0c049f651ca5a27ad7f49c19957ca2648"
+  },
+  "token_id": "tsa-2334b4fa76c6c03c",
+  "tsa_anchor_id": "tsa-1",
+  "tsa_fingerprint": "a2e24abf8a65feae08ad2775bab10b625195b0774f15e84d9d244bf4a57b078f"
+}

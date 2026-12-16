@@ -1,0 +1,39 @@
+{
+  "api_version": "1.0",
+  "checks": {
+    "consistency": true,
+    "continuity": true,
+    "production_trust": false,
+    "registry": false,
+    "revocations": false,
+    "timestamps": false
+  },
+  "created_at": "2026-12-16T07:58:28.151665Z",
+  "decision": "BLOCK",
+  "decision_sha256": "e5bda06300c8a34a58f5477b380d9ad305fba233b388a6204af0699adebea3be",
+  "execution_capability_created": false,
+  "execution_permitted": false,
+  "manifest_summary": {
+    "all_valid": true,
+    "checked_files": 392,
+    "failed": [],
+    "repositories": 18
+  },
+  "mode": "OFFLINE_TRUST_ANCHOR_VERIFIER",
+  "production_registry_configured": false,
+  "reasons": [
+    "AnchorError: no trust anchors configured",
+    "no production-authenticated trust anchor registry",
+    "no live trusted timestamp tokens",
+    "no live CRL/OCSP evidence"
+  ],
+  "release_authorized": false,
+  "release_executed": false,
+  "schema": "TrustAnchorDecision/1",
+  "upstream_decisions": {
+    "authorityproof": "BLOCK",
+    "boundaryproof": "BLOCK",
+    "executionproof": "BLOCK",
+    "policyproof": "BLOCK"
+  }
+}

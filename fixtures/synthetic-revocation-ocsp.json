@@ -1,0 +1,21 @@
+{
+  "assurance": "SYNTHETIC_TEST_ONLY",
+  "authority_anchor_id": "rev-1",
+  "evidence_id": "rev-80c15f434e5ff804",
+  "expires_at": "2026-12-16T13:00:00Z",
+  "issued_at": "2026-12-16T11:00:00Z",
+  "kind": "OCSP",
+  "nonce_sha256": "7c7a745b4cc1f81827b4e02846fb62279ada8d63f8a9fbf6660a2991d3ae3047",
+  "schema": "AnchorRevocationEvidence/1",
+  "serial": "synthetic-serial",
+  "signature": {
+    "algorithm": "HMAC-SHA256-TEST-ONLY",
+    "key_id": "test-key-1",
+    "signer_fingerprint": "8aca996bfafd4561f2e16ce2f833c40eba5d1a27c6ccbb7a29122ed0c71b2671",
+    "signer_id": "rev-1",
+    "value": "82cf724ec32025e0ea952197f130c09e3d8a07ab4984a97a4a444c472c548dc7"
+  },
+  "status": "GOOD",
+  "target_anchor_id": "tsa-1",
+  "target_fingerprint": "a2e24abf8a65feae08ad2775bab10b625195b0774f15e84d9d244bf4a57b078f"
+}

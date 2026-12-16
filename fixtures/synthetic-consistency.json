@@ -1,0 +1,9 @@
+[
+  {
+    "head_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "previous_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema": "AnchorConsistencyRecord/1",
+    "sequence": 1,
+    "tree_id": "default"
+  }
+]

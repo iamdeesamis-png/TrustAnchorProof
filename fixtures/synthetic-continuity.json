@@ -1,0 +1,8 @@
+{
+  "upstream_digests": {
+    "authorityproof": "62a7ba4c07638ff4c0b4b88c671542309cc06ef3edabf0511a9a57dbdf627562",
+    "boundaryproof": "c15c04589635f9d30b9025623648da826ffd6fc7f815604d09447f214ab75758",
+    "executionproof": "1b58e6d006db3053583dfce6eca149b7fe89fb42bf38ec423aa912f42f9c7c28",
+    "policyproof": "62a20000ffe3a7d07f1c8ee4beadb43a01ce294bfb063979e53750187332ac74"
+  }
+}
